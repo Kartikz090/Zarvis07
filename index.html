@@ -1,32 +1,134 @@
+<!-- index.html -->
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>For Someone Special ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>For Meenzy ❤️</title>
 
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <div class="container">
-    <h1>Hey Beautiful ❤️</h1>
+  <!-- FLOATING HEARTS -->
+  <div class="hearts">
+    <span>❤️</span>
+    <span>💖</span>
+    <span>💕</span>
+    <span>💘</span>
+    <span>❤️</span>
+    <span>💖</span>
+  </div>
 
-    <p id="message">
-      From the day I met you,  
-      my life became more beautiful 🌸
-      <br><br>
-      I just want to say...
+  <!-- SCREEN 1 -->
+  <div class="screen active" id="screen1">
+
+    <h1 class="mainTitle">
+      ❤️ I LOVE YOU MEENZY ❤️
+    </h1>
+
+    <p class="subTitle">
+      Someone very special has a surprise for you 💌
     </p>
 
-    <h2>Will You Be My Girlfriend? 💍</h2>
+    <button onclick="openWelcome()">
+      Meenzy Please Click Here 💖
+    </button>
 
-    <button onclick="showLove()">YES ❤️</button>
+  </div>
 
-    <div id="result"></div>
+  <!-- SCREEN 2 -->
+  <div class="screen" id="screen2">
+
+    <h1>
+      Welcome Meenzy 🌸
+    </h1>
+
+    <p class="passwordText">
+      Please Enter Password 🔐
+    </p>
+
+    <input type="password"
+           id="password"
+           placeholder="Enter Password">
+
+    <br>
+
+    <button onclick="checkPassword()">
+      Unlock ❤️
+    </button>
+
+    <p id="wrong"></p>
+
+  </div>
+
+  <!-- SCREEN 3 -->
+  <div class="screen proposalScreen" id="screen3">
+
+    <h1 class="proposalTitle">
+      💍 Dear Meenzy 💍
+    </h1>
+
+    <div class="proposalBox">
+
+      <p>
+        From the very first moment I talked to you,
+        something changed inside me ✨
+      </p>
+
+      <p>
+        Your smile makes my bad days beautiful 🌸
+      </p>
+
+      <p>
+        Your voice gives peace to my heart 💖
+      </p>
+
+      <p>
+        I don’t know what future holds,
+        but I know one thing for sure...
+      </p>
+
+      <p>
+        I want YOU in my life forever ❤️
+      </p>
+
+      <p>
+        So today, with all my heart... 💍
+      </p>
+
+      <h2>
+        Will You Be Mine Forever? 🥺❤️
+      </h2>
+
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="btnContainer">
+
+      <button class="yesBtn"
+              onclick="sayYes()">
+        YES ❤️
+      </button>
+
+      <button class="noBtn"
+              id="noBtn">
+        NO 😭
+      </button>
+
+    </div>
+
+    <!-- FINAL MESSAGE -->
+    <div id="finalMessage"></div>
+
   </div>
 
   <script src="script.js"></script>
+
 </body>
 
 </html>
